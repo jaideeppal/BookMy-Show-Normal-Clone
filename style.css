@@ -1,0 +1,45 @@
+.container{
+  background-color: blue;
+  /* height:500px;
+  width: 400px; */
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+}
+/* general css dektop ke liye likha  */
+.box{
+  height: 300px;
+  width: 300px;
+  color: red;
+  background-color: aqua;
+  margin: 20px;
+}
+ /* //Mobile phone  */
+@media (max-width:600px) {
+  .container{
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* max width for tablet 900px , 601 px min tablet */
+
+@media (min-width:601px) and (max-width:900px){
+  .container{
+ grid-template-columns: repeat(2, 1fr);
+  }
+  
+}
+
+/* for laptop desktop */
+ @media (min-width:1020px) {
+  .container{
+    grid-template-columns: repeat(4, 1fr);
+  }
+ }
+/* @media (max-width:500px) {
+  .container{
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+}  
+} */
